@@ -1,0 +1,24 @@
+name: employee_location_tracking
+description: Employee Location Tracking module for existing Flutter app (foreground/background, offline, map, sync).
+version: 1.0.0
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_osm_plugin: ^1.4.3
+  flutter_riverpod: ^2.5.0
+  sqflite: ^2.3.0
+  path: ^1.9.0
+  path_provider: ^2.1.0
+  connectivity_plus: ^6.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+
